@@ -50,6 +50,20 @@ export function Footer() {
             <InstagramIcon />
             {CONTACT_INFO.instagram}
           </a>
+          <a
+            href={CONTACT_INFO.addressHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-11 items-center hover:text-josun-blue"
+          >
+            <address className="not-italic">
+              {CONTACT_INFO.addressLines.map((line) => (
+                <span key={line} className="block">
+                  {line}
+                </span>
+              ))}
+            </address>
+          </a>
         </div>
       </div>
 

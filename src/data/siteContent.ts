@@ -357,6 +357,13 @@ export const CONTACT_INFO = {
   whatsappHref: 'https://wa.me/85261148185',
   instagram: '@josunenglish.hk',
   instagramHref: 'https://www.instagram.com/josunenglish.hk/',
+  addressLines: [
+    '4C, Lippo Leighton Tower',
+    'Leighton Rd, Causeway Bay',
+    'Hong Kong Island, Hong Kong',
+  ],
+  addressHref:
+    'https://www.google.com/maps/search/?api=1&query=Lippo+Leighton+Tower+Leighton+Rd+Causeway+Bay+Hong+Kong',
   // Owner note: josunenglish.org is available and she's okay with it as
   // the eventual site domain — surfaced here, not wired to anything yet.
   domainNote: 'josunenglish.org',

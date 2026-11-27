@@ -101,6 +101,20 @@ export function Contact() {
             >
               {CONTACT_INFO.instagram}
             </a>
+            <a
+              href={CONTACT_INFO.addressHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-11 items-center py-2 font-heading text-josun-blue hover:underline"
+            >
+              <address className="not-italic">
+                {CONTACT_INFO.addressLines.map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+              </address>
+            </a>
           </div>
 
           <img
